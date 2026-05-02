@@ -1,0 +1,63 @@
+[
+    {
+      "name": "Arjun Mehta",
+      "email": "arjun.mehta@gmail.com",
+      "age": 23,
+      "city": "Chandigarh"
+    },
+    {
+      "name": "Kavya Sharma",
+      "email": "kavya.sharma@gmail.com",
+      "age": 26,
+      "city": "Dehradun"
+    },
+    {
+      "name": "Ritesh Verma",
+      "email": "ritesh.verma@gmail.com",
+      "age": 24,
+      "city": "Gwalior"
+    },
+    {
+      "name": "Meera Iyer",
+      "email": "meera.iyer@gmail.com",
+      "age": 22,
+      "city": "Coimbatore"
+    },
+    {
+      "name": "Siddharth Rao",
+      "email": "siddharth.rao@gmail.com",
+      "age": 27,
+      "city": "Mangaluru"
+    },
+    {
+      "name": "Nandini Kulkarni",
+      "email": "nandini.k@gmail.com",
+      "age": 25,
+      "city": "Belagavi"    
+    },
+    {
+      "name": "Harsh Malhotra",
+      "email": "harsh.malhotra@gmail.com",
+      "age": 28,
+      "city": "Ludhiana"
+    },
+    {
+      "name": "Tanvi Deshpande",
+      "email": "tanvi.deshpande@gmail.com",
+      "age": 21,
+      "city": "Satara"
+    },
+    {
+      "name": "Aditya Chavan",
+      "email": "aditya.chavan@gmail.com",
+      "age": 26,
+      "city": "Akola"
+    },
+    {
+      "name": "Ishita Banerjee",
+      "email": "ishita.banerjee@gmail.com",
+      "age": 24,
+      "city": "Howrah"
+    }
+  ]
+  
